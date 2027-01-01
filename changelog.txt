@@ -1,6 +1,26 @@
 context.elementum changelog
 ===============
 
+[B]v0.0.18[/B] - 2027-01-01
+ - Added Play and Download for shows of the Kodi library. Play starts the
+   next episode. Needs an Elementum that is newer than 0.1.125.
+ - Play and Download of items from other add-ons use their TMDB ID, or search
+   for the full name, not only for the label like "1. Pilot".
+ - Fixed Download for items that are not in the Kodi library.
+ - Fixed Play and Download for titles with a slash, like "Face/Off".
+ - Fixed "Mark as watched" for seasons and episodes of TheMovieDB Helper.
+ - Fixed the start on Kodi builds with a name in their version.
+ - Added the 16 languages that Elementum has, and completed Croatian, Hebrew
+   and Italian.
+ - Menu actions start faster, without the "requests" and "future" modules.
+
+[B]v0.0.17[/B] - 2026-11-02
+ - Fixed the "Playback failed" message after Download, Assign torrent, Remove
+   from library and Mark as watched.
+
+[B]v0.0.16[/B] - 2026-11-02
+ - Updated translations.
+
 [B]v0.0.15[/B] - 2025-10-05
  - Version 0.0.15
  - Fixed "Assign torrent" for TheMovieDB Helper items (#35). Thanks to
