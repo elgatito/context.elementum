@@ -28,28 +28,8 @@ msgctxt "#32002"
 msgid "Assign torrent"
 msgstr ""
 
-msgctxt "#32003"
-msgid "General"
-msgstr ""
-
-msgctxt "#32004"
-msgid "TMDB Api Key"
-msgstr ""
-
-msgctxt "#32005"
-msgid "Please define TMDB API key"
-msgstr ""
-
-msgctxt "#32006"
-msgid "TMDB API key not defined"
-msgstr ""
-
 msgctxt "#32007"
 msgid "Error"
-msgstr ""
-
-msgctxt "#32008"
-msgid "Cannot search TMDB"
 msgstr ""
 
 msgctxt "#32009"

@@ -30,29 +30,9 @@ msgctxt "#32002"
 msgid "Assign torrent"
 msgstr "Назначить торрент"
 
-msgctxt "#32003"
-msgid "General"
-msgstr "Общие"
-
-msgctxt "#32004"
-msgid "TMDB Api Key"
-msgstr ""
-
-msgctxt "#32005"
-msgid "Please define TMDB API key"
-msgstr "Пожалуйста, введите ключ TMDB API"
-
-msgctxt "#32006"
-msgid "TMDB API key not defined"
-msgstr "Ключ TMDB API не установлен"
-
 msgctxt "#32007"
 msgid "Error"
 msgstr "Ошибка"
-
-msgctxt "#32008"
-msgid "Cannot search TMDB"
-msgstr "Невозможно найти в TMDB"
 
 msgctxt "#32009"
 msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"

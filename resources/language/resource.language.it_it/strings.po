@@ -24,35 +24,15 @@ msgstr "Riproduci"
 
 msgctxt "#32001"
 msgid "Info"
-msgstr ""
+msgstr "Info"
 
 msgctxt "#32002"
 msgid "Assign torrent"
 msgstr "Assegna torrent"
 
-msgctxt "#32003"
-msgid "General"
-msgstr "Generale"
-
-msgctxt "#32004"
-msgid "TMDB Api Key"
-msgstr "Api Key TMDB"
-
-msgctxt "#32005"
-msgid "Please define TMDB API key"
-msgstr "Si prega di definire la Api Key TMDB"
-
-msgctxt "#32006"
-msgid "TMDB API key not defined"
-msgstr "Api Key TMDB non definita"
-
 msgctxt "#32007"
 msgid "Error"
 msgstr "Errore"
-
-msgctxt "#32008"
-msgid "Cannot search TMDB"
-msgstr "Impossibile cercare TMDB"
 
 msgctxt "#32009"
 msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"
@@ -64,44 +44,44 @@ msgstr "Assegnare torrent con [COLOR FF46B3B3]Elementum[/COLOR]"
 
 msgctxt "#32011"
 msgid "[COLOR FF46B3B3]Elementum[/COLOR] Menu..."
-msgstr ""
+msgstr "Menu [COLOR FF46B3B3]Elementum[/COLOR]..."
 
 msgctxt "#32012"
 msgid "Download"
-msgstr ""
+msgstr "Scarica"
 
 msgctxt "#32013"
 msgid "Downloading with [COLOR FF46B3B3]Elementum[/COLOR]"
-msgstr ""
+msgstr "Download con [COLOR FF46B3B3]Elementum[/COLOR]"
 
 msgctxt "#32014"
 msgid "Could not find TMDB info"
-msgstr ""
+msgstr "Impossibile trovare informazioni su TMDB"
 
 msgctxt "#32015"
 msgid "Could not get torrent info"
-msgstr ""
+msgstr "Impossibile ottenere informazioni sul torrent"
 
 msgctxt "#32016"
 msgid "Could not get Kodi library ID"
-msgstr ""
+msgstr "Impossibile ottenere l'ID della libreria di Kodi"
 
 msgctxt "#32017"
 msgid "Remove from library"
-msgstr ""
+msgstr "Rimuovi dalla libreria"
 
 msgctxt "#32018"
 msgid "Mark as watched in Trakt"
-msgstr ""
+msgstr "Segna come visto su Trakt"
 
 msgctxt "#32019"
 msgid "Mark as unwatched in Trakt"
-msgstr ""
+msgstr "Segna come non visto su Trakt"
 
 msgctxt "#32020"
 msgid "Play with custom search query"
-msgstr ""
+msgstr "Riproduci con ricerca personalizzata"
 
 msgctxt "#32021"
 msgid "Download with custom search query"
-msgstr ""
+msgstr "Scarica con ricerca personalizzata"

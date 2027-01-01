@@ -24,35 +24,15 @@ msgstr "Reprodukcija"
 
 msgctxt "#32001"
 msgid "Info"
-msgstr ""
+msgstr "Informacije"
 
 msgctxt "#32002"
 msgid "Assign torrent"
 msgstr "Dodijeli torrent"
 
-msgctxt "#32003"
-msgid "General"
-msgstr "Općenito"
-
-msgctxt "#32004"
-msgid "TMDB Api Key"
-msgstr "TMDB API ključ"
-
-msgctxt "#32005"
-msgid "Please define TMDB API key"
-msgstr "Navedite TMDB API ključ"
-
-msgctxt "#32006"
-msgid "TMDB API key not defined"
-msgstr "TMDB API ključ nije naveden"
-
 msgctxt "#32007"
 msgid "Error"
 msgstr "Greška"
-
-msgctxt "#32008"
-msgid "Cannot search TMDB"
-msgstr "Nemoguće TMDB pretraživanje"
 
 msgctxt "#32009"
 msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"
@@ -64,44 +44,44 @@ msgstr "Dodjeljivanje torrent u [COLOR FF46B3B3]Elementum[/COLOR]"
 
 msgctxt "#32011"
 msgid "[COLOR FF46B3B3]Elementum[/COLOR] Menu..."
-msgstr ""
+msgstr "[COLOR FF46B3B3]Elementum[/COLOR] izbornik..."
 
 msgctxt "#32012"
 msgid "Download"
-msgstr ""
+msgstr "Preuzimanje"
 
 msgctxt "#32013"
 msgid "Downloading with [COLOR FF46B3B3]Elementum[/COLOR]"
-msgstr ""
+msgstr "Preuzimanje u [COLOR FF46B3B3]Elementumu[/COLOR]"
 
 msgctxt "#32014"
 msgid "Could not find TMDB info"
-msgstr ""
+msgstr "Nemoguć pronalazak TMDB informacija"
 
 msgctxt "#32015"
 msgid "Could not get torrent info"
-msgstr ""
+msgstr "Nemoguće dohvaćanje informacija o torrentu"
 
 msgctxt "#32016"
 msgid "Could not get Kodi library ID"
-msgstr ""
+msgstr "Nemoguće dohvaćanje ID-a Kodi videoteke"
 
 msgctxt "#32017"
 msgid "Remove from library"
-msgstr ""
+msgstr "Ukloni iz videoteke"
 
 msgctxt "#32018"
 msgid "Mark as watched in Trakt"
-msgstr ""
+msgstr "Označi kao odgledano u Traktu"
 
 msgctxt "#32019"
 msgid "Mark as unwatched in Trakt"
-msgstr ""
+msgstr "Označi kao neodgledano u Traktu"
 
 msgctxt "#32020"
 msgid "Play with custom search query"
-msgstr ""
+msgstr "Reprodukcija s prilagođenim upitom pretrage"
 
 msgctxt "#32021"
 msgid "Download with custom search query"
-msgstr ""
+msgstr "Preuzimanje s prilagođenim upitom pretrage"

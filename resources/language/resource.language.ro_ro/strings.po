@@ -1,0 +1,85 @@
+# Kodi Media Center language file
+# Addon Name: Elementum Context Helper
+# Addon id: context.elementum
+# Addon Provider: elgatito
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-01-27 19:53+0200\n"
+"PO-Revision-Date: 2027-01-01 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: ro\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#32000"
+msgid "Play"
+msgstr "Redă"
+
+msgctxt "#32001"
+msgid "Info"
+msgstr "Info"
+
+msgctxt "#32002"
+msgid "Assign torrent"
+msgstr "Atribuie torrent"
+
+msgctxt "#32007"
+msgid "Error"
+msgstr "Eroare"
+
+msgctxt "#32009"
+msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"
+msgstr "Se redă cu [COLOR FF46B3B3]Elementum[/COLOR]"
+
+msgctxt "#32010"
+msgid "Assigning torrent with [COLOR FF46B3B3]Elementum[/COLOR]"
+msgstr "Se atribuie torrentul cu [COLOR FF46B3B3]Elementum[/COLOR]"
+
+msgctxt "#32011"
+msgid "[COLOR FF46B3B3]Elementum[/COLOR] Menu..."
+msgstr "Meniu [COLOR FF46B3B3]Elementum[/COLOR]..."
+
+msgctxt "#32012"
+msgid "Download"
+msgstr "Descarcă"
+
+msgctxt "#32013"
+msgid "Downloading with [COLOR FF46B3B3]Elementum[/COLOR]"
+msgstr "Se descarcă cu [COLOR FF46B3B3]Elementum[/COLOR]"
+
+msgctxt "#32014"
+msgid "Could not find TMDB info"
+msgstr "Nu s-au găsit informații TMDB"
+
+msgctxt "#32015"
+msgid "Could not get torrent info"
+msgstr "Nu s-au putut obține informații despre torrent"
+
+msgctxt "#32016"
+msgid "Could not get Kodi library ID"
+msgstr "Nu s-a putut obține ID-ul din biblioteca Kodi"
+
+msgctxt "#32017"
+msgid "Remove from library"
+msgstr "Șterge din bibliotecă"
+
+msgctxt "#32018"
+msgid "Mark as watched in Trakt"
+msgstr "Marchează ca vizionat în Trakt"
+
+msgctxt "#32019"
+msgid "Mark as unwatched in Trakt"
+msgstr "Marchează ca nevizionat în Trakt"
+
+msgctxt "#32020"
+msgid "Play with custom search query"
+msgstr "Redă cu o căutare personalizată"
+
+msgctxt "#32021"
+msgid "Download with custom search query"
+msgstr "Descarcă cu o căutare personalizată"

@@ -50,10 +50,19 @@
     <extension point="kodi.addon.metadata">
         <summary lang="ru">Elementum Контекстное меню</summary>
         <summary lang="en">Elementum Context Menu</summary>
+        <summary lang="hr">Elementum kontekstni izbornik</summary>
+        <summary lang="es">Menú contextual de Elementum</summary>
+        <summary lang="sv">Elementum kontextmeny</summary>
         <description lang="ru">Контекстное меню для Elementum.</description>
         <description lang="en">Context Menu for Elementum.</description>
+        <description lang="hr">Kontekstni izbornik za Elementum.</description>
+        <description lang="es">Menú contextual para Elementum.</description>
+        <description lang="sv">Kontextmeny för Elementum.</description>
         <disclaimer lang="ru">Автор не несёт ответственности за использование дополнения, не распространяет данные, выводимые дополнением.</disclaimer>
         <disclaimer lang="en">The author is not responsible for addon usage and does not host or distribute any of the content displayed by this addon.</disclaimer>
+        <disclaimer lang="hr">Autor nije odgovoran za korištenje dodatka te ne posjeduje i ne distribuira sadržaj koji dodatak prikazuje.</disclaimer>
+        <disclaimer lang="es">El autor no es responsable del uso del complemento y no aloja ni distribuye ningún contenido que este muestre.</disclaimer>
+        <disclaimer lang="sv">Skaparen ansvarar inte för hur tillägget används och lagrar eller distribuerar inget av innehållet som visas.</disclaimer>
         <license>WTFPL, Version 2, December 2004. See included LICENSE.</license>
         <website>https://elementum.surge.sh</website>
         <source>https://github.com/elgatito/context.elementum</source>

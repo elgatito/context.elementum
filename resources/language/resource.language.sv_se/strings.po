@@ -30,29 +30,9 @@ msgctxt "#32002"
 msgid "Assign torrent"
 msgstr "Tilldela torrent"
 
-msgctxt "#32003"
-msgid "General"
-msgstr "Allmänt"
-
-msgctxt "#32004"
-msgid "TMDB Api Key"
-msgstr "TMDB Api-nyckel"
-
-msgctxt "#32005"
-msgid "Please define TMDB API key"
-msgstr "Definiera TMDB API-nyckel"
-
-msgctxt "#32006"
-msgid "TMDB API key not defined"
-msgstr "TMDB API-nyckel inte definierad"
-
 msgctxt "#32007"
 msgid "Error"
 msgstr "Fel"
-
-msgctxt "#32008"
-msgid "Cannot search TMDB"
-msgstr "Kan inte söka i TMDB"
 
 msgctxt "#32009"
 msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"

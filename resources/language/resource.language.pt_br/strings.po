@@ -1,0 +1,85 @@
+# Kodi Media Center language file
+# Addon Name: Elementum Context Helper
+# Addon id: context.elementum
+# Addon Provider: elgatito
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kodi Addons\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2016-01-27 19:53+0200\n"
+"PO-Revision-Date: 2027-01-01 12:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: pt_BR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "#32000"
+msgid "Play"
+msgstr "Reproduzir"
+
+msgctxt "#32001"
+msgid "Info"
+msgstr "Informação"
+
+msgctxt "#32002"
+msgid "Assign torrent"
+msgstr "Atribuir torrent"
+
+msgctxt "#32007"
+msgid "Error"
+msgstr "Erro"
+
+msgctxt "#32009"
+msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"
+msgstr "Reproduzindo com [COLOR FF46B3B3]Elementum[/COLOR]"
+
+msgctxt "#32010"
+msgid "Assigning torrent with [COLOR FF46B3B3]Elementum[/COLOR]"
+msgstr "Atribuindo torrent com [COLOR FF46B3B3]Elementum[/COLOR]"
+
+msgctxt "#32011"
+msgid "[COLOR FF46B3B3]Elementum[/COLOR] Menu..."
+msgstr "Menu do [COLOR FF46B3B3]Elementum[/COLOR]..."
+
+msgctxt "#32012"
+msgid "Download"
+msgstr "Baixar"
+
+msgctxt "#32013"
+msgid "Downloading with [COLOR FF46B3B3]Elementum[/COLOR]"
+msgstr "Baixando com [COLOR FF46B3B3]Elementum[/COLOR]"
+
+msgctxt "#32014"
+msgid "Could not find TMDB info"
+msgstr "Não foi possível encontrar informações no TMDB"
+
+msgctxt "#32015"
+msgid "Could not get torrent info"
+msgstr "Não foi possível obter informações do torrent"
+
+msgctxt "#32016"
+msgid "Could not get Kodi library ID"
+msgstr "Não foi possível obter o ID da biblioteca do Kodi"
+
+msgctxt "#32017"
+msgid "Remove from library"
+msgstr "Remover da biblioteca"
+
+msgctxt "#32018"
+msgid "Mark as watched in Trakt"
+msgstr "Marcar como visto no Trakt"
+
+msgctxt "#32019"
+msgid "Mark as unwatched in Trakt"
+msgstr "Marcar como não visto no Trakt"
+
+msgctxt "#32020"
+msgid "Play with custom search query"
+msgstr "Reproduzir com pesquisa personalizada"
+
+msgctxt "#32021"
+msgid "Download with custom search query"
+msgstr "Baixar com pesquisa personalizada"

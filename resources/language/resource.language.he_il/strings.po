@@ -24,35 +24,15 @@ msgstr "הפעלה"
 
 msgctxt "#32001"
 msgid "Info"
-msgstr ""
+msgstr "מידע"
 
 msgctxt "#32002"
 msgid "Assign torrent"
 msgstr "השמה"
 
-msgctxt "#32003"
-msgid "General"
-msgstr "כללי"
-
-msgctxt "#32004"
-msgid "TMDB Api Key"
-msgstr "מפתח API ל־TMDB"
-
-msgctxt "#32005"
-msgid "Please define TMDB API key"
-msgstr "נא להגדיר מפתח API ל־TMDB"
-
-msgctxt "#32006"
-msgid "TMDB API key not defined"
-msgstr "מפתח API ל־TMDB לא מוגדר"
-
 msgctxt "#32007"
 msgid "Error"
 msgstr "שגיאה"
-
-msgctxt "#32008"
-msgid "Cannot search TMDB"
-msgstr "לא ניתן לחפש ב־TMDB"
 
 msgctxt "#32009"
 msgid "Playing with [COLOR FF46B3B3]Elementum[/COLOR]"
@@ -64,44 +44,44 @@ msgstr "שיוך סטרים ל־ [COLOR FF46B3B3]Elementum[/COLOR]"
 
 msgctxt "#32011"
 msgid "[COLOR FF46B3B3]Elementum[/COLOR] Menu..."
-msgstr ""
+msgstr "תפריט [COLOR FF46B3B3]Elementum[/COLOR]..."
 
 msgctxt "#32012"
 msgid "Download"
-msgstr ""
+msgstr "הורדה"
 
 msgctxt "#32013"
 msgid "Downloading with [COLOR FF46B3B3]Elementum[/COLOR]"
-msgstr ""
+msgstr "הורדה באמצעות [COLOR FF46B3B3]Elementum[/COLOR]"
 
 msgctxt "#32014"
 msgid "Could not find TMDB info"
-msgstr ""
+msgstr "לא נמצא מידע ב־TMDB"
 
 msgctxt "#32015"
 msgid "Could not get torrent info"
-msgstr ""
+msgstr "לא ניתן לקבל מידע על הטורנט"
 
 msgctxt "#32016"
 msgid "Could not get Kodi library ID"
-msgstr ""
+msgstr "לא ניתן לקבל את מזהה הספריה של Kodi"
 
 msgctxt "#32017"
 msgid "Remove from library"
-msgstr ""
+msgstr "הסרה מהספריה"
 
 msgctxt "#32018"
 msgid "Mark as watched in Trakt"
-msgstr ""
+msgstr "סימון כנצפה ב־Trakt"
 
 msgctxt "#32019"
 msgid "Mark as unwatched in Trakt"
-msgstr ""
+msgstr "סימון כלא נצפה ב־Trakt"
 
 msgctxt "#32020"
 msgid "Play with custom search query"
-msgstr ""
+msgstr "הפעלה עם שאילתת חיפוש מותאמת אישית"
 
 msgctxt "#32021"
 msgid "Download with custom search query"
-msgstr ""
+msgstr "הורדה עם שאילתת חיפוש מותאמת אישית"
