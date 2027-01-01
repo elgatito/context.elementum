@@ -154,7 +154,8 @@ def doPlayDownload(action, is_custom=False):
         path = sys.listitem.getfilename()
     except AttributeError:
         path = sys.listitem.getPath()
-    if path.startswith("plugin://plugin.video.elementum"):
+    # A show in the lists of Elementum has the path of its seasons, which cannot be played
+    if path.startswith("plugin://plugin.video.elementum") and mediatype != 'tvshow':
         use_elementum_path = True
 
     if action == "play":
