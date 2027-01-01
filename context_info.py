@@ -5,7 +5,7 @@ import xbmc
 import xbmcgui
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), 'lib'))
 
-from plugin import getJSONResponse
+from plugin import getJSONResponse, getPath, getUniqueID, kodi_version
 
 from elementum.logger import log
 
@@ -65,23 +65,14 @@ info_labels = [
     "ListItem.PercentPlayed",
 ]
 
-build_version = xbmc.getInfoLabel("System.BuildVersion")
-kodi_version = int(build_version.split()[0][:2])
-
 if __name__ == '__main__':
     item = sys.listitem  # xbmcgui.ListItem()
-    try:
-        path = item.getfilename()
-    except AttributeError:
-        path = item.getPath()
+    path = getPath()
     truelabel = item.getLabel()
     infolabel = xbmc.getInfoLabel('ListItem.Label')
     dbid = xbmc.getInfoLabel('ListItem.DBID')
     mediatype = xbmc.getInfoLabel('ListItem.DBTYPE')
-    try:
-        tmdbID = item.getUniqueID('tmdb') if kodi_version < 20 else item.getVideoInfoTag().getUniqueID('tmdb')
-    except AttributeError:
-        tmdbID = "not supported"
+    tmdbID = getUniqueID('tmdb')
 
     properties = {
         'resume_time': item.getProperty('ResumeTime') if kodi_version < 20 else item.getVideoInfoTag().getResumeTime(),

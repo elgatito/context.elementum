@@ -2,9 +2,7 @@
 <addon id="context.elementum" name="Elementum Context Helper" version="0.0.17" provider-name="elgatito">
     <requires>
         <import addon="xbmc.addon" version="16.0.0" />
-        <import addon="script.module.requests"/>
         <import addon="plugin.video.elementum" optional="true"/>
-        <import addon="script.module.future" version="0.16.0.4"/>
     </requires>
     <extension point="kodi.context.item">
         <menu id="kodi.core.main">
